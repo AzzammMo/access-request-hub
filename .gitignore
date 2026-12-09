@@ -1,0 +1,28 @@
+# .NET build artifacts
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+
+# User secrets and environment variables
+.env
+.env.*
+!.env.example
+secrets.json
+
+# Frontend dependencies
+**/node_modules/
+**/dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
