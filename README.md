@@ -1,13 +1,18 @@
 # Access Request Hub
 
-\<p align="center">
-&#x20; \*\*A Fullstack Access Request Management System\*\*
+<p align="center">
+  **A Fullstack Access Request Management System**
+  
+  A centralized platform for managing internal application access requests, multi-level approvals, and auditable workflow transitions.
+</p>
 
-A centralized platform for managing internal application access requests, multi-level approvals, and auditable workflow transitions.
-
-\</p>
-
-\<p align="center">   ![.NET]\([https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet&logoColor=white](https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet\&logoColor=white))   ![React]\([https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black](https://img.shields.io/badge/React-19-61DAFB?logo=react\&logoColor=black))   ![Vite]\([https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white](https://img.shields.io/badge/Vite-8-646CFF?logo=vite\&logoColor=white))   ![MySQL]\([https://img.shields.io/badge/MySQL-8-4479A1?logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-8-4479A1?logo=mysql\&logoColor=white))   ![Tests]\([https://img.shields.io/badge/Integration_Tests-11_Passed-success](https://img.shields.io/badge/Integration_Tests-11_Passed-success)) \</p>
+<p align="center">
+  ![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet&logoColor=white)
+  ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
+  ![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
+  ![MySQL](https://img.shields.io/badge/MySQL-8-4479A1?logo=mysql&logoColor=white)
+  ![Tests](https://img.shields.io/badge/Integration_Tests-11_Passed-success)
+</p>
 
 ---
 
@@ -23,25 +28,37 @@ The application was developed as an end-to-end engineering assessment, emphasizi
 
 ## Application Preview
 
-The following screenshots provide an overview of the application's main interface and workflow.
+The following screenshots showcase the main application interfaces, from dashboard monitoring to request management and approval tracking.
 
 ### 01. Dashboard Overview
 
+<p align="center">
+  <img src="docs/01-dashboard.png" alt="Access Request Hub Dashboard" width="100%">
+</p>
 
-
-*Centralized overview of access request activities and workflow information.*
+<p align="center">
+  <em>Centralized dashboard providing an overview of access request activities and workflow information.</em>
+</p>
 
 ### 02. Request Management
 
+<p align="center">
+  <img src="docs/02-request-management.png" alt="Access Request Hub Request Management" width="100%">
+</p>
 
-
-*Request submission and personal request management, including request status tracking.*
+<p align="center">
+  <em>Request submission and personal request management, including request status tracking.</em>
+</p>
 
 ### 03. Approval and Audit Trail
 
+<p align="center">
+  <img src="docs/03-approval-audit.png" alt="Access Request Hub Approval and Audit Trail" width="100%">
+</p>
 
-
-*Approval workflow and request history, providing visibility into decisions and audit events.*
+<p align="center">
+  <em>Approval workflow and request history, providing visibility into decisions and audit events.</em>
+</p>
 
 ---
 
@@ -67,12 +84,12 @@ The following screenshots provide an overview of the application's main interfac
 
 Requests are classified as high-risk when they involve either Production environment access or Admin-level access.
 
-| Request condition     | Approval workflow      |
-| --------------------- | ---------------------- |
-| NonProduction + Read  | Manager                |
-| Production + Read     | Manager → System Owner |
+| Request Condition | Approval Workflow |
+|---|---|
+| NonProduction + Read | Manager |
+| Production + Read | Manager → System Owner |
 | NonProduction + Admin | Manager → System Owner |
-| Production + Admin    | Manager → System Owner |
+| Production + Admin | Manager → System Owner |
 
 ### 4. Audit Trail
 
@@ -97,19 +114,19 @@ The application provides a simulated user switcher for demonstrating different r
 
 ## Technology Stack
 
-| Layer             | Technology                              |
-| ----------------- | --------------------------------------- |
-| Frontend          | React, JavaScript                       |
-| Build Tool        | Vite                                    |
-| Styling           | Tailwind CSS                            |
-| Backend           | ASP.NET Core Web API                    |
-| Runtime           | .NET 10                                 |
-| ORM               | Entity Framework Core                   |
-| Database          | MySQL                                   |
-| HTTP Client       | Axios                                   |
-| API Documentation | Swagger / OpenAPI                       |
-| Testing           | xUnit, ASP.NET Core Integration Testing |
-| Version Control   | Git                                     |
+| Layer | Technology |
+|---|---|
+| Frontend | React, JavaScript |
+| Build Tool | Vite |
+| Styling | Tailwind CSS |
+| Backend | ASP.NET Core Web API |
+| Runtime | .NET 10 |
+| ORM | Entity Framework Core |
+| Database | MySQL |
+| HTTP Client | Axios |
+| API Documentation | Swagger / OpenAPI |
+| Testing | xUnit, ASP.NET Core Integration Testing |
+| Version Control | Git |
 
 ---
 
@@ -148,7 +165,9 @@ access-request-hub/
 │   └── AccessRequest.Tests/
 │
 ├── docs/
-│   └── images/
+│   ├── 01-dashboard.png
+│   ├── 02-request-management.png
+│   └── 03-approval-audit.png
 │
 ├── AccessRequestHub.slnx
 ├── PLAN.md
@@ -227,7 +246,7 @@ Example:
 
 Adjust the database name, username, and password according to your local MySQL configuration.
 
-Do not commit real database credentials.
+**Do not commit real database credentials.**
 
 ### 3. Apply Database Migrations
 
@@ -320,20 +339,20 @@ The backend and frontend must both be running for the application to work correc
 
 The application includes five seeded users representing the required business roles.
 
-| User  | Email                                              | Role         | Responsibility                     |
-| ----- | -------------------------------------------------- | ------------ | ---------------------------------- |
-| Alice | [alice@example.local](mailto\:alice@example.local) | Requester    | Submits access requests            |
-| Bob   | [bob@example.local](mailto\:bob@example.local)     | Manager      | Approves Alice's requests          |
-| Carol | [carol@example.local](mailto\:carol@example.local) | SystemOwner  | Owns CRM                           |
-| Dana  | [dana@example.local](mailto\:dana@example.local)   | SystemOwner  | Owns Finance Portal                |
-| Erin  | [erin@example.local](mailto\:erin@example.local)   | AdminAuditor | Reviews requests and audit history |
+| User | Email | Role | Responsibility |
+|---|---|---|---|
+| Alice | alice@example.local | Requester | Submits access requests |
+| Bob | bob@example.local | Manager | Approves Alice's requests |
+| Carol | carol@example.local | SystemOwner | Owns CRM |
+| Dana | dana@example.local | SystemOwner | Owns Finance Portal |
+| Erin | erin@example.local | AdminAuditor | Reviews requests and audit history |
 
 ### Seeded Applications
 
-| Application    | System Owner |
-| -------------- | ------------ |
-| CRM            | Carol        |
-| Finance Portal | Dana         |
+| Application | System Owner |
+|---|---|
+| CRM | Carol |
+| Finance Portal | Dana |
 
 ### Available Access Options
 
@@ -362,7 +381,7 @@ The following scenarios demonstrate the critical business workflows implemented 
 5. Open the Approval Inbox.
 6. Approve the request.
 
-Expected result: The request transitions to `Approved` after Manager approval.
+**Expected result:** The request transitions to `Approved` after Manager approval.
 
 ### Scenario 2 — Production Access Request
 
@@ -371,7 +390,7 @@ Expected result: The request transitions to `Approved` after Manager approval.
 3. Switch to Bob and approve.
 4. Switch to Carol and approve.
 
-Expected result: The request progresses from Manager approval to System Owner approval before reaching `Approved`.
+**Expected result:** The request progresses from Manager approval to System Owner approval before reaching `Approved`.
 
 ### Scenario 3 — Administrative Access Request
 
@@ -379,7 +398,7 @@ Expected result: The request progresses from Manager approval to System Owner ap
 2. Submit a Finance Portal request with NonProduction and Admin.
 3. Switch to Bob and approve.
 
-Expected result: The request is forwarded to Dana for System Owner approval.
+**Expected result:** The request is forwarded to Dana for System Owner approval.
 
 ### Scenario 4 — Rejected Request
 
@@ -388,25 +407,25 @@ Expected result: The request is forwarded to Dana for System Owner approval.
 3. Reject the request with a valid reason.
 4. Open the request detail.
 
-Expected result: The request becomes `Rejected`, the rejection reason is recorded, and the audit history contains the decision.
+**Expected result:** The request becomes `Rejected`, the rejection reason is recorded, and the audit history contains the decision.
 
 ### Scenario 5 — Authorization Protection
 
 Attempt to approve a request using a user who is not the assigned approver.
 
-Expected result: The backend rejects the unauthorized action.
+**Expected result:** The backend rejects the unauthorized action.
 
 ### Scenario 6 — Duplicate Submission
 
 Submit the same request again using the same `ClientRequestId`.
 
-Expected result: The existing request is returned rather than creating a duplicate business record.
+**Expected result:** The existing request is returned rather than creating a duplicate business record.
 
 ### Scenario 7 — Concurrent Approval
 
 Submit two approval actions against the same request version.
 
-Expected result: Only one state transition succeeds. The competing stale action receives a conflict response.
+**Expected result:** Only one state transition succeeds. The competing stale action receives a conflict response.
 
 ---
 
@@ -416,19 +435,19 @@ The backend integration test suite validates the application's critical business
 
 ### Test Coverage
 
-| Area                  | Validation                                       |
-| --------------------- | ------------------------------------------------ |
-| Request creation      | Successful requester submission                  |
-| Standard approval     | Manager approval                                 |
-| High-risk approval    | Manager-to-System Owner escalation               |
-| System Owner approval | Final approval                                   |
-| Audit trail           | Approval history retrieval                       |
-| Authorization         | Self-approval and unauthorized access protection |
-| Concurrency           | Stale version conflict                           |
-| Rejection             | Rejection reason and final status                |
-| Idempotency           | Duplicate request protection                     |
+| Area | Validation |
+|---|---|
+| Request creation | Successful requester submission |
+| Standard approval | Manager approval |
+| High-risk approval | Manager-to-System Owner escalation |
+| System Owner approval | Final approval |
+| Audit trail | Approval history retrieval |
+| Authorization | Self-approval and unauthorized access protection |
+| Concurrency | Stale version conflict |
+| Rejection | Rejection reason and final status |
+| Idempotency | Duplicate request protection |
 
-**Verified test result:** 11 integration tests passed.
+**Verified test result: 11 integration tests passed.**
 
 ### Run the Tests
 
@@ -452,17 +471,17 @@ The integration tests use a dedicated test database to isolate test execution fr
 
 The backend exposes RESTful endpoints for user context, request management, approvals, and audit history.
 
-| Method | Endpoint                     | Description                      |
-| ------ | ---------------------------- | -------------------------------- |
-| GET    | `/api/users`                 | Retrieve demo users              |
-| GET    | `/api/me`                    | Retrieve current demo user       |
-| POST   | `/api/requests`              | Create an access request         |
-| GET    | `/api/requests/my`           | Retrieve current user's requests |
-| GET    | `/api/requests/{id}`         | Retrieve request details         |
-| GET    | `/api/requests/{id}/audit`   | Retrieve request audit history   |
-| GET    | `/api/approvals/inbox`       | Retrieve assigned approval inbox |
-| POST   | `/api/requests/{id}/approve` | Approve a request                |
-| POST   | `/api/requests/{id}/reject`  | Reject a request                 |
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/api/users` | Retrieve demo users |
+| GET | `/api/me` | Retrieve current demo user |
+| POST | `/api/requests` | Create an access request |
+| GET | `/api/requests/my` | Retrieve current user's requests |
+| GET | `/api/requests/{id}` | Retrieve request details |
+| GET | `/api/requests/{id}/audit` | Retrieve request audit history |
+| GET | `/api/approvals/inbox` | Retrieve assigned approval inbox |
+| POST | `/api/requests/{id}/approve` | Approve a request |
+| POST | `/api/requests/{id}/reject` | Reject a request |
 
 Interactive API documentation is available through Swagger when the backend is running in Development mode.
 
@@ -484,14 +503,14 @@ The implementation emphasizes correctness and backend-enforced business rules.
 
 ## Engineering Documentation
 
-Additional engineering evidence is provided in the repository:
+Additional engineering evidence and implementation details are available in the repository:
 
-| Document                     | Purpose                                                                       |
-| ---------------------------- | ----------------------------------------------------------------------------- |
-| [PLAN.md](PLAN.md)           | Architecture, implementation plan, testing strategy, and technical trade-offs |
-| [AI_USAGE.md](AI_USAGE.md)   | AI-assisted development interactions and verification                         |
-| [REVIEW.md](REVIEW.md)       | Engineering review, known limitations, and deferred work                      |
-| [INTEGRITY.md](INTEGRITY.md) | Engineering ownership and provenance declaration                              |
+| Document | Purpose |
+|---|---|
+| [PLAN.md](PLAN.md) | Architecture, implementation plan, testing strategy, and technical trade-offs. |
+| [AI_USAGE.md](AI_USAGE.md) | AI-assisted development interactions and verification. |
+| [REVIEW.md](REVIEW.md) | Engineering review, known limitations, and deferred work. |
+| [INTEGRITY.md](INTEGRITY.md) | Engineering ownership and provenance declaration. |
 
 ---
 
