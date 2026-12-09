@@ -2,16 +2,18 @@
 
 <p align="center">
   **A Fullstack Access Request Management System**
-  
-  A centralized platform for managing internal application access requests, multi-level approvals, and auditable workflow transitions.
+ 
+<p align="center">
+  A centralized platform for managing internal application access requests,<br>
+  multi-level approvals, and auditable workflow transitions.
 </p>
 
 <p align="center">
-  ![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet&logoColor=white)
-  ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
-  ![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
-  ![MySQL](https://img.shields.io/badge/MySQL-8-4479A1?logo=mysql&logoColor=white)
-  ![Tests](https://img.shields.io/badge/Integration_Tests-11_Passed-success)
+  <img src="https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet&logoColor=white" alt=".NET 10">
+  <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black" alt="React 19">
+  <img src="https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white" alt="Vite 8">
+  <img src="https://img.shields.io/badge/MySQL-8-4479A1?logo=mysql&logoColor=white" alt="MySQL 8">
+  <img src="https://img.shields.io/badge/Integration_Tests-11_Passed-success" alt="11 Integration Tests Passed">
 </p>
 
 ---
