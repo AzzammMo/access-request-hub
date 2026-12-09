@@ -758,7 +758,7 @@ The demo authentication mechanism must be replaced with an appropriate productio
 
 ---
 
-## 15. Engineering Documentation
+## 15. Documentation
 
 Additional engineering evidence and implementation decisions are documented separately.
 
@@ -787,4 +787,4 @@ Further capabilities are intentionally deferred until additional requirements ar
 
 ## License
 
-This repository was developed for an engineering assessment. All rights and usage are subject to the applicable assessment and submission terms.
+This repository was developed for an assessment recruitment. All rights and usage are subject to the applicable assessment and submission terms.
