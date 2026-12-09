@@ -1,7 +1,7 @@
 # Access Request Hub
 
 <p align="center">
-  **A Fullstack Access Request Management System**
+  *A Fullstack Access Request Management System*
  
 <p align="center">
   A centralized platform for managing internal application access requests,<br>
