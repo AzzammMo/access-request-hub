@@ -2,4 +2,7 @@
   <Folder Name="/backend/">
     <Project Path="backend/AccessRequest.Api/AccessRequest.Api.csproj" />
   </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AccessRequest.Tests/AccessRequest.Tests.csproj" />
+  </Folder>
 </Solution>

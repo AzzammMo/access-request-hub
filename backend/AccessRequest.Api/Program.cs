@@ -1,4 +1,4 @@
-
+using AccessRequest.Api.Services;
 using AccessRequest.Api.Data;
 using Microsoft.EntityFrameworkCore;
 
@@ -9,6 +9,24 @@ var builder = WebApplication.CreateBuilder(args);
 // ======================================
 
 builder.Services.AddControllers();
+
+// Current User / Demo Authentication
+builder.Services.AddHttpContextAccessor();
+
+builder.Services.AddScoped<
+    ICurrentUserService,
+    CurrentUserService
+>();
+
+builder.Services.AddScoped<
+    IAccessRequestService,
+    AccessRequestService
+>();
+
+builder.Services.AddScoped<
+    IApprovalService,
+    ApprovalService
+>();
 
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
@@ -114,3 +132,4 @@ app.MapGet("/api/health/database", async (
 // ======================================
 
 app.Run();
+public partial class Program { }
