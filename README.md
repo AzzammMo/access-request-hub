@@ -30,7 +30,7 @@ The system is designed around an important engineering principle: **a business-c
 
 This means that authorization, approval routing, request status transitions, duplicate protection, and concurrency validation are handled by server-side application logic and supported by database constraints.
 
-### Engineering Objectives
+### Objectives
 
 The implementation focuses on five core objectives:
 
